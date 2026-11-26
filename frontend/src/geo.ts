@@ -1,0 +1,16 @@
+export const STATE_CENTROIDS: Record<string, [number, number]> = {
+  Odisha: [20.95, 85.1],
+  "Andhra Pradesh": [15.9, 80.9],
+  "West Bengal": [22.57, 88.36],
+  "Tamil Nadu": [11.13, 79.83],
+  Gujarat: [21.76, 72.15],
+  Maharashtra: [18.52, 73.86],
+  Kerala: [10.85, 76.27],
+  Karnataka: [14.52, 74.52],
+  Goa: [15.3, 74.12],
+  Puducherry: [11.94, 79.83],
+  Lakshadweep: [10.57, 72.64],
+  Assam: [26.2, 92.94],
+  Jharkhand: [23.61, 85.48],
+  "Dadra and Nagar Haveli and Daman and Diu": [20.4, 72.83],
+};

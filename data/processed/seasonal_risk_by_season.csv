@@ -1,0 +1,17 @@
+season,state,event_count,risk_score,risk_level,active_months,cyclones
+Post-monsoon,Odisha,5,16.0,Red,November|October,Bulbul|Dana|Odisha Super Cyclone|Phailin|Titli
+Post-monsoon,Andhra Pradesh,4,14.0,Red,December|October,Hudhud|Phailin|Phethai|Titli
+Post-monsoon,Tamil Nadu,4,10.0,Red,December|November,Burevi|Gaja|Nivar|Vardah
+Pre-monsoon,West Bengal,3,10.0,Red,May,Amphan|Remal|Yaas
+Pre-monsoon,Gujarat,2,8.0,Red,June|May,Biparjoy|Tauktae
+Pre-monsoon,Odisha,2,7.0,Orange,May,Fani|Yaas
+Pre-monsoon,Maharashtra,2,6.0,Orange,June|May,Nisarga|Tauktae
+Post-monsoon,West Bengal,2,5.0,Orange,November|October,Bulbul|Dana
+Pre-monsoon,Dadra and Nagar Haveli and Daman and Diu,1,4.0,Orange,May,Tauktae
+Pre-monsoon,Goa,1,4.0,Orange,May,Tauktae
+Pre-monsoon,Karnataka,1,4.0,Orange,May,Tauktae
+Pre-monsoon,Kerala,1,4.0,Orange,May,Tauktae
+Post-monsoon,Puducherry,1,3.0,Yellow,November,Nivar
+Pre-monsoon,Jharkhand,1,3.0,Yellow,May,Yaas
+Pre-monsoon,Assam,1,2.0,Yellow,May,Remal
+Post-monsoon,Kerala,1,1.0,Yellow,December,Burevi

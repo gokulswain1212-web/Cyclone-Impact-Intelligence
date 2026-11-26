@@ -1,0 +1,22 @@
+cyclone_id,cyclone_name,year,month,month_name,season,state,imd_intensity_category,intensity_weight,max_wind_speed_kmh,coastal_priority,state_death_prior,intensity_death_prior,empirical_deaths,deaths_reported,people_affected_million,people_exposed_million,economic_damage_usd_million,predicted_deaths,actual_severity,predicted_severity,severity_match,adjacent_match,economic_class,estimated_people_million
+IND_1999_01,Odisha Super Cyclone,1999,10.0,October,Post-monsoon,Odisha,Extremely Severe Cyclonic Storm,4.0,,1.0,33.5,55.0,52.4,9843.0,,12.63,2500.0,38.8,Extreme,High,False,True,Severe,2.24
+IND_2010_01,Laila,2010,,,Unknown,Andhra Pradesh,Severe Cyclonic Storm,2.0,,0.95,18.0,6.0,9.9255,6.0,,,,14.4,Low,Moderate,False,True,Moderate,1.08
+IND_2010_02,Phet,2010,,,Unknown,Gujarat,Very Severe Cyclonic Storm,3.0,,0.8,67.0,27.5,39.5425,5.0,,,,33.2,Low,Moderate,False,True,High,1.47
+IND_2010_03,Jal,2010,,,Unknown,Andhra Pradesh,Very Severe Cyclonic Storm,3.0,,0.95,18.0,27.5,26.141875000000002,54.0,,,,21.6,High,Moderate,False,True,High,1.63
+IND_2011_01,Thane,2011,,,Unknown,Tamil Nadu,Very Severe Cyclonic Storm,3.0,,0.85,24.0,27.5,27.075625,48.0,,,,19.2,High,Moderate,False,True,High,1.52
+IND_2012_01,Nilam,2012,,,Unknown,Andhra Pradesh,Cyclonic Storm,1.0,,0.95,18.0,41.0,36.32425,75.0,,,,25.1,High,Moderate,False,True,Limited,0.54
+IND_2013_01,Phailin,2013,10.0,October,Post-monsoon,Andhra Pradesh,Extremely Severe Cyclonic Storm,4.0,175.0,0.95,18.0,55.0,57.2546875,21.0,13.23,13.23,633.5,67.5,Moderate,High,False,True,Severe,2.17
+IND_2013_02,Helen,2013,,,Unknown,Andhra Pradesh,Severe Cyclonic Storm,2.0,,0.95,18.0,6.0,9.9255,6.0,,,,14.5,Low,Moderate,False,True,Moderate,1.08
+IND_2014_01,Hudhud,2014,10.0,October,Post-monsoon,Andhra Pradesh,Extremely Severe Cyclonic Storm,4.0,185.0,0.95,18.0,55.0,60.2178125,46.0,,,,61.3,High,High,True,True,Severe,2.17
+IND_2016_01,Vardah,2016,12.0,December,Post-monsoon,Tamil Nadu,Very Severe Cyclonic Storm,3.0,130.0,0.85,24.0,27.5,25.6559375,6.0,,,,21.5,Low,Moderate,False,True,High,1.52
+IND_2018_01,Titli,2018,10.0,October,Post-monsoon,Andhra Pradesh,Very Severe Cyclonic Storm,3.0,150.0,0.95,18.0,27.5,27.623437499999998,78.0,,,,22.4,High,Moderate,False,True,High,1.63
+IND_2018_02,Gaja,2018,11.0,November,Post-monsoon,Tamil Nadu,Very Severe Cyclonic Storm,3.0,120.0,0.85,24.0,27.5,24.23625,45.0,,,,17.9,High,Moderate,False,True,High,1.52
+IND_2018_03,Phethai,2018,12.0,December,Post-monsoon,Andhra Pradesh,Very Severe Cyclonic Storm,3.0,,0.95,18.0,27.5,26.141875000000002,8.0,,,,25.6,Low,Moderate,False,True,High,1.63
+IND_2019_01,Fani,2019,5.0,May,Pre-monsoon,Odisha,Extremely Severe Cyclonic Storm,4.0,175.0,1.0,33.5,55.0,62.9875,64.0,,16.5,2352.0,62.2,High,High,True,True,Severe,2.24
+IND_2019_02,Bulbul,2019,11.0,November,Post-monsoon,West Bengal,Very Severe Cyclonic Storm,3.0,120.0,0.9,18.0,27.5,22.807499999999997,41.0,,,,19.2,High,Moderate,False,True,High,1.57
+IND_2020_01,Amphan,2020,5.0,May,Pre-monsoon,West Bengal,Super Cyclonic Storm,5.0,160.0,0.9,18.0,98.0,88.11200000000002,98.0,,,,70.3,Extreme,Extreme,True,True,Catastrophic,2.62
+IND_2020_02,Nisarga,2020,6.0,June,Pre-monsoon,Maharashtra,Severe Cyclonic Storm,2.0,110.0,0.65,22.0,6.0,9.71025,4.0,,,,11.8,Low,Low,True,True,Moderate,0.88
+IND_2020_03,Nivar,2020,11.0,November,Post-monsoon,Tamil Nadu,Very Severe Cyclonic Storm,3.0,120.0,0.85,24.0,27.5,24.23625,4.0,,,,21.2,Low,Moderate,False,True,High,1.52
+IND_2020_04,Burevi,2020,12.0,December,Post-monsoon,Tamil Nadu,Cyclonic Storm,1.0,,0.85,24.0,41.0,36.83274999999999,7.0,,,,35.2,Low,Moderate,False,True,Limited,0.51
+IND_2021_01,Tauktae,2021,5.0,May,Pre-monsoon,Maharashtra,Extremely Severe Cyclonic Storm,4.0,185.0,0.65,22.0,55.0,54.549687500000005,118.0,,,,45.2,Extreme,High,False,True,Severe,1.75
+IND_2021_02,Yaas,2021,5.0,May,Pre-monsoon,West Bengal,Very Severe Cyclonic Storm,3.0,130.0,0.9,18.0,27.5,24.258125000000003,14.0,,,,24.2,Moderate,Moderate,True,True,High,1.57

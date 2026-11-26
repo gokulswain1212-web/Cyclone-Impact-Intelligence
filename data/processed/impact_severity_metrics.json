@@ -1,0 +1,14 @@
+{
+  "status": "ok",
+  "method": "hybrid_empirical_rf_intensity_floor_loo",
+  "sklearn_version": "1.9.1",
+  "trained_rows": 21,
+  "mae_deaths": 491.68,
+  "mae_deaths_excluding_super_cyclone": 26.05,
+  "mae_deaths_capped": 32.49,
+  "severity_class_accuracy": 0.238,
+  "adjacent_class_accuracy": 1.0,
+  "disclaimer": "Impact severity blends historical intensity priors with a small model. 1999 Super Cyclone is treated as an outlier. Planning use only \u2014 not an official loss forecast. Rainfall, storm surge, flooding, and live weather conditions are not model inputs.",
+  "model_path": "C:\\Users\\LENOVO\\Desktop\\Cyclone_Impact_Intelligence\\models\\impact_severity_rf.joblib",
+  "predictions_csv": "C:\\Users\\LENOVO\\Desktop\\Cyclone_Impact_Intelligence\\data\\processed\\impact_severity_historical.csv"
+}

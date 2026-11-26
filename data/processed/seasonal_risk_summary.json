@@ -1,0 +1,1010 @@
+{
+  "status": "ok",
+  "method": "historical_frequency_intensity_weighted",
+  "disclaimer": "Seasonal risk is derived from this project's verified historical sample only. It is not an official IMD warning product.",
+  "event_count": 28,
+  "events_with_landfall_date": 18,
+  "exposure_rows": 53,
+  "dated_exposure_rows": 32,
+  "matrix": [
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "state": "West Bengal",
+      "event_count": 3,
+      "risk_score": 10.0,
+      "risk_level": "Red",
+      "cyclones": [
+        "Amphan",
+        "Remal",
+        "Yaas"
+      ]
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "state": "Odisha",
+      "event_count": 2,
+      "risk_score": 7.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Fani",
+        "Yaas"
+      ]
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "state": "Goa",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "state": "Gujarat",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "state": "Karnataka",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "state": "Kerala",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "state": "Maharashtra",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "state": "Jharkhand",
+      "event_count": 1,
+      "risk_score": 3.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Yaas"
+      ]
+    },
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "state": "Assam",
+      "event_count": 1,
+      "risk_score": 2.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Remal"
+      ]
+    },
+    {
+      "month": 6,
+      "month_name": "June",
+      "season": "Pre-monsoon",
+      "state": "Gujarat",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Biparjoy"
+      ]
+    },
+    {
+      "month": 6,
+      "month_name": "June",
+      "season": "Pre-monsoon",
+      "state": "Maharashtra",
+      "event_count": 1,
+      "risk_score": 2.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Nisarga"
+      ]
+    },
+    {
+      "month": 10,
+      "month_name": "October",
+      "season": "Post-monsoon",
+      "state": "Odisha",
+      "event_count": 4,
+      "risk_score": 13.0,
+      "risk_level": "Red",
+      "cyclones": [
+        "Dana",
+        "Odisha Super Cyclone",
+        "Phailin",
+        "Titli"
+      ]
+    },
+    {
+      "month": 10,
+      "month_name": "October",
+      "season": "Post-monsoon",
+      "state": "Andhra Pradesh",
+      "event_count": 3,
+      "risk_score": 11.0,
+      "risk_level": "Red",
+      "cyclones": [
+        "Hudhud",
+        "Phailin",
+        "Titli"
+      ]
+    },
+    {
+      "month": 10,
+      "month_name": "October",
+      "season": "Post-monsoon",
+      "state": "West Bengal",
+      "event_count": 1,
+      "risk_score": 2.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Dana"
+      ]
+    },
+    {
+      "month": 11,
+      "month_name": "November",
+      "season": "Post-monsoon",
+      "state": "Tamil Nadu",
+      "event_count": 2,
+      "risk_score": 6.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Gaja",
+        "Nivar"
+      ]
+    },
+    {
+      "month": 11,
+      "month_name": "November",
+      "season": "Post-monsoon",
+      "state": "Odisha",
+      "event_count": 1,
+      "risk_score": 3.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Bulbul"
+      ]
+    },
+    {
+      "month": 11,
+      "month_name": "November",
+      "season": "Post-monsoon",
+      "state": "Puducherry",
+      "event_count": 1,
+      "risk_score": 3.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Nivar"
+      ]
+    },
+    {
+      "month": 11,
+      "month_name": "November",
+      "season": "Post-monsoon",
+      "state": "West Bengal",
+      "event_count": 1,
+      "risk_score": 3.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Bulbul"
+      ]
+    },
+    {
+      "month": 12,
+      "month_name": "December",
+      "season": "Post-monsoon",
+      "state": "Tamil Nadu",
+      "event_count": 2,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Burevi",
+        "Vardah"
+      ]
+    },
+    {
+      "month": 12,
+      "month_name": "December",
+      "season": "Post-monsoon",
+      "state": "Andhra Pradesh",
+      "event_count": 1,
+      "risk_score": 3.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Phethai"
+      ]
+    },
+    {
+      "month": 12,
+      "month_name": "December",
+      "season": "Post-monsoon",
+      "state": "Kerala",
+      "event_count": 1,
+      "risk_score": 1.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Burevi"
+      ]
+    }
+  ],
+  "by_season": [
+    {
+      "season": "Post-monsoon",
+      "state": "Odisha",
+      "event_count": 5,
+      "risk_score": 16.0,
+      "risk_level": "Red",
+      "active_months": [
+        "November",
+        "October"
+      ],
+      "cyclones": [
+        "Bulbul",
+        "Dana",
+        "Odisha Super Cyclone",
+        "Phailin",
+        "Titli"
+      ]
+    },
+    {
+      "season": "Post-monsoon",
+      "state": "Andhra Pradesh",
+      "event_count": 4,
+      "risk_score": 14.0,
+      "risk_level": "Red",
+      "active_months": [
+        "December",
+        "October"
+      ],
+      "cyclones": [
+        "Hudhud",
+        "Phailin",
+        "Phethai",
+        "Titli"
+      ]
+    },
+    {
+      "season": "Post-monsoon",
+      "state": "Tamil Nadu",
+      "event_count": 4,
+      "risk_score": 10.0,
+      "risk_level": "Red",
+      "active_months": [
+        "December",
+        "November"
+      ],
+      "cyclones": [
+        "Burevi",
+        "Gaja",
+        "Nivar",
+        "Vardah"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "West Bengal",
+      "event_count": 3,
+      "risk_score": 10.0,
+      "risk_level": "Red",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Amphan",
+        "Remal",
+        "Yaas"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Gujarat",
+      "event_count": 2,
+      "risk_score": 8.0,
+      "risk_level": "Red",
+      "active_months": [
+        "June",
+        "May"
+      ],
+      "cyclones": [
+        "Biparjoy",
+        "Tauktae"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Odisha",
+      "event_count": 2,
+      "risk_score": 7.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Fani",
+        "Yaas"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Maharashtra",
+      "event_count": 2,
+      "risk_score": 6.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "June",
+        "May"
+      ],
+      "cyclones": [
+        "Nisarga",
+        "Tauktae"
+      ]
+    },
+    {
+      "season": "Post-monsoon",
+      "state": "West Bengal",
+      "event_count": 2,
+      "risk_score": 5.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "November",
+        "October"
+      ],
+      "cyclones": [
+        "Bulbul",
+        "Dana"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Goa",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Karnataka",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Kerala",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "season": "Post-monsoon",
+      "state": "Puducherry",
+      "event_count": 1,
+      "risk_score": 3.0,
+      "risk_level": "Yellow",
+      "active_months": [
+        "November"
+      ],
+      "cyclones": [
+        "Nivar"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Jharkhand",
+      "event_count": 1,
+      "risk_score": 3.0,
+      "risk_level": "Yellow",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Yaas"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Assam",
+      "event_count": 1,
+      "risk_score": 2.0,
+      "risk_level": "Yellow",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Remal"
+      ]
+    },
+    {
+      "season": "Post-monsoon",
+      "state": "Kerala",
+      "event_count": 1,
+      "risk_score": 1.0,
+      "risk_level": "Yellow",
+      "active_months": [
+        "December"
+      ],
+      "cyclones": [
+        "Burevi"
+      ]
+    }
+  ],
+  "peak_months": [
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "event_count": 5,
+      "risk_score": 46.0,
+      "states": [
+        "Assam",
+        "Dadra and Nagar Haveli and Daman and Diu",
+        "Goa",
+        "Gujarat",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Maharashtra",
+        "Odisha",
+        "West Bengal"
+      ]
+    },
+    {
+      "month": 10,
+      "month_name": "October",
+      "season": "Post-monsoon",
+      "event_count": 5,
+      "risk_score": 26.0,
+      "states": [
+        "Andhra Pradesh",
+        "Odisha",
+        "West Bengal"
+      ]
+    },
+    {
+      "month": 11,
+      "month_name": "November",
+      "season": "Post-monsoon",
+      "event_count": 3,
+      "risk_score": 15.0,
+      "states": [
+        "Odisha",
+        "Puducherry",
+        "Tamil Nadu",
+        "West Bengal"
+      ]
+    },
+    {
+      "month": 12,
+      "month_name": "December",
+      "season": "Post-monsoon",
+      "event_count": 3,
+      "risk_score": 8.0,
+      "states": [
+        "Andhra Pradesh",
+        "Kerala",
+        "Tamil Nadu"
+      ]
+    },
+    {
+      "month": 6,
+      "month_name": "June",
+      "season": "Pre-monsoon",
+      "event_count": 2,
+      "risk_score": 6.0,
+      "states": [
+        "Gujarat",
+        "Maharashtra"
+      ]
+    }
+  ],
+  "month_totals": [
+    {
+      "month": 5,
+      "month_name": "May",
+      "season": "Pre-monsoon",
+      "event_count": 5,
+      "risk_score": 46.0,
+      "states": [
+        "Assam",
+        "Dadra and Nagar Haveli and Daman and Diu",
+        "Goa",
+        "Gujarat",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Maharashtra",
+        "Odisha",
+        "West Bengal"
+      ]
+    },
+    {
+      "month": 10,
+      "month_name": "October",
+      "season": "Post-monsoon",
+      "event_count": 5,
+      "risk_score": 26.0,
+      "states": [
+        "Andhra Pradesh",
+        "Odisha",
+        "West Bengal"
+      ]
+    },
+    {
+      "month": 11,
+      "month_name": "November",
+      "season": "Post-monsoon",
+      "event_count": 3,
+      "risk_score": 15.0,
+      "states": [
+        "Odisha",
+        "Puducherry",
+        "Tamil Nadu",
+        "West Bengal"
+      ]
+    },
+    {
+      "month": 12,
+      "month_name": "December",
+      "season": "Post-monsoon",
+      "event_count": 3,
+      "risk_score": 8.0,
+      "states": [
+        "Andhra Pradesh",
+        "Kerala",
+        "Tamil Nadu"
+      ]
+    },
+    {
+      "month": 6,
+      "month_name": "June",
+      "season": "Pre-monsoon",
+      "event_count": 2,
+      "risk_score": 6.0,
+      "states": [
+        "Gujarat",
+        "Maharashtra"
+      ]
+    }
+  ],
+  "state_totals": [
+    {
+      "state": "Odisha",
+      "event_count": 9,
+      "risk_score": 27.0,
+      "risk_level": "Red",
+      "cyclones": [
+        "Asani",
+        "Bulbul",
+        "Dana",
+        "Fani",
+        "Montha",
+        "Odisha Super Cyclone",
+        "Phailin",
+        "Titli",
+        "Yaas"
+      ]
+    },
+    {
+      "state": "Andhra Pradesh",
+      "event_count": 10,
+      "risk_score": 26.0,
+      "risk_level": "Red",
+      "cyclones": [
+        "Asani",
+        "Helen",
+        "Hudhud",
+        "Jal",
+        "Laila",
+        "Montha",
+        "Nilam",
+        "Phailin",
+        "Phethai",
+        "Titli"
+      ]
+    },
+    {
+      "state": "Tamil Nadu",
+      "event_count": 10,
+      "risk_score": 23.0,
+      "risk_level": "Red",
+      "cyclones": [
+        "Burevi",
+        "Gaja",
+        "Jal",
+        "Mandous",
+        "Montha",
+        "Nilam",
+        "Nivar",
+        "Ockhi",
+        "Thane",
+        "Vardah"
+      ]
+    },
+    {
+      "state": "West Bengal",
+      "event_count": 6,
+      "risk_score": 17.0,
+      "risk_level": "Red",
+      "cyclones": [
+        "Amphan",
+        "Bulbul",
+        "Dana",
+        "Montha",
+        "Remal",
+        "Yaas"
+      ]
+    },
+    {
+      "state": "Gujarat",
+      "event_count": 3,
+      "risk_score": 11.0,
+      "risk_level": "Red",
+      "cyclones": [
+        "Biparjoy",
+        "Phet",
+        "Tauktae"
+      ]
+    },
+    {
+      "state": "Maharashtra",
+      "event_count": 3,
+      "risk_score": 9.0,
+      "risk_level": "Red",
+      "cyclones": [
+        "Nisarga",
+        "Phet",
+        "Tauktae"
+      ]
+    },
+    {
+      "state": "Kerala",
+      "event_count": 3,
+      "risk_score": 8.0,
+      "risk_level": "Red",
+      "cyclones": [
+        "Burevi",
+        "Ockhi",
+        "Tauktae"
+      ]
+    },
+    {
+      "state": "Puducherry",
+      "event_count": 3,
+      "risk_score": 7.0,
+      "risk_level": "Red",
+      "cyclones": [
+        "Mandous",
+        "Nivar",
+        "Thane"
+      ]
+    },
+    {
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "state": "Goa",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "state": "Karnataka",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "state": "Jharkhand",
+      "event_count": 1,
+      "risk_score": 3.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Yaas"
+      ]
+    },
+    {
+      "state": "Lakshadweep",
+      "event_count": 1,
+      "risk_score": 3.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Ockhi"
+      ]
+    },
+    {
+      "state": "Assam",
+      "event_count": 1,
+      "risk_score": 2.0,
+      "risk_level": "Yellow",
+      "cyclones": [
+        "Remal"
+      ]
+    }
+  ],
+  "top_red_zones": [
+    {
+      "season": "Post-monsoon",
+      "state": "Odisha",
+      "event_count": 5,
+      "risk_score": 16.0,
+      "risk_level": "Red",
+      "active_months": [
+        "November",
+        "October"
+      ],
+      "cyclones": [
+        "Bulbul",
+        "Dana",
+        "Odisha Super Cyclone",
+        "Phailin",
+        "Titli"
+      ]
+    },
+    {
+      "season": "Post-monsoon",
+      "state": "Andhra Pradesh",
+      "event_count": 4,
+      "risk_score": 14.0,
+      "risk_level": "Red",
+      "active_months": [
+        "December",
+        "October"
+      ],
+      "cyclones": [
+        "Hudhud",
+        "Phailin",
+        "Phethai",
+        "Titli"
+      ]
+    },
+    {
+      "season": "Post-monsoon",
+      "state": "Tamil Nadu",
+      "event_count": 4,
+      "risk_score": 10.0,
+      "risk_level": "Red",
+      "active_months": [
+        "December",
+        "November"
+      ],
+      "cyclones": [
+        "Burevi",
+        "Gaja",
+        "Nivar",
+        "Vardah"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "West Bengal",
+      "event_count": 3,
+      "risk_score": 10.0,
+      "risk_level": "Red",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Amphan",
+        "Remal",
+        "Yaas"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Gujarat",
+      "event_count": 2,
+      "risk_score": 8.0,
+      "risk_level": "Red",
+      "active_months": [
+        "June",
+        "May"
+      ],
+      "cyclones": [
+        "Biparjoy",
+        "Tauktae"
+      ]
+    }
+  ],
+  "orange_zones": [
+    {
+      "season": "Pre-monsoon",
+      "state": "Odisha",
+      "event_count": 2,
+      "risk_score": 7.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Fani",
+        "Yaas"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Maharashtra",
+      "event_count": 2,
+      "risk_score": 6.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "June",
+        "May"
+      ],
+      "cyclones": [
+        "Nisarga",
+        "Tauktae"
+      ]
+    },
+    {
+      "season": "Post-monsoon",
+      "state": "West Bengal",
+      "event_count": 2,
+      "risk_score": 5.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "November",
+        "October"
+      ],
+      "cyclones": [
+        "Bulbul",
+        "Dana"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Goa",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Karnataka",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Tauktae"
+      ]
+    },
+    {
+      "season": "Pre-monsoon",
+      "state": "Kerala",
+      "event_count": 1,
+      "risk_score": 4.0,
+      "risk_level": "Orange",
+      "active_months": [
+        "May"
+      ],
+      "cyclones": [
+        "Tauktae"
+      ]
+    }
+  ],
+  "season_order": [
+    "Winter",
+    "Pre-monsoon",
+    "Monsoon",
+    "Post-monsoon"
+  ]
+}

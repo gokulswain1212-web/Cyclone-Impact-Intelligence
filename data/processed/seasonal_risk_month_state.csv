@@ -1,0 +1,23 @@
+month,month_name,season,state,event_count,risk_score,risk_level,cyclones
+5,May,Pre-monsoon,West Bengal,3,10.0,Red,Amphan|Remal|Yaas
+5,May,Pre-monsoon,Odisha,2,7.0,Orange,Fani|Yaas
+5,May,Pre-monsoon,Dadra and Nagar Haveli and Daman and Diu,1,4.0,Orange,Tauktae
+5,May,Pre-monsoon,Goa,1,4.0,Orange,Tauktae
+5,May,Pre-monsoon,Gujarat,1,4.0,Orange,Tauktae
+5,May,Pre-monsoon,Karnataka,1,4.0,Orange,Tauktae
+5,May,Pre-monsoon,Kerala,1,4.0,Orange,Tauktae
+5,May,Pre-monsoon,Maharashtra,1,4.0,Orange,Tauktae
+5,May,Pre-monsoon,Jharkhand,1,3.0,Yellow,Yaas
+5,May,Pre-monsoon,Assam,1,2.0,Yellow,Remal
+6,June,Pre-monsoon,Gujarat,1,4.0,Orange,Biparjoy
+6,June,Pre-monsoon,Maharashtra,1,2.0,Yellow,Nisarga
+10,October,Post-monsoon,Odisha,4,13.0,Red,Dana|Odisha Super Cyclone|Phailin|Titli
+10,October,Post-monsoon,Andhra Pradesh,3,11.0,Red,Hudhud|Phailin|Titli
+10,October,Post-monsoon,West Bengal,1,2.0,Yellow,Dana
+11,November,Post-monsoon,Tamil Nadu,2,6.0,Orange,Gaja|Nivar
+11,November,Post-monsoon,Odisha,1,3.0,Yellow,Bulbul
+11,November,Post-monsoon,Puducherry,1,3.0,Yellow,Nivar
+11,November,Post-monsoon,West Bengal,1,3.0,Yellow,Bulbul
+12,December,Post-monsoon,Tamil Nadu,2,4.0,Orange,Burevi|Vardah
+12,December,Post-monsoon,Andhra Pradesh,1,3.0,Yellow,Phethai
+12,December,Post-monsoon,Kerala,1,1.0,Yellow,Burevi
